@@ -1,0 +1,33 @@
+.flex{
+display:flex;
+}
+.sb{
+    justify-content: space-evenly;
+}
+.br{
+    position: relative;
+    top:20%;
+    right:20px;
+}
+.link{
+    display:block;
+    position: relative;
+    color: aliceblue !important;
+    top:25%;
+    right:20px;
+    float:right;
+    font-size: 18px;
+    font-family: Montserrat;
+}
+.inactive{
+    background-color:transparent;
+}
+.active{
+    background-color: #023649;
+    animation: ease-in;
+}
+@media screen and (max-width:800px) {
+    .link{
+        display:none
+    }
+}
