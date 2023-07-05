@@ -96,17 +96,17 @@ function OffCanvasExample({ name, ...props }) {
         {/* <Button variant="primary" onClick={handleShow} style={{position:"realtive",top:"200px",left:"300px",zIndex:"1000"}}>
           {name}
         </Button> */}
-        <Offcanvas show={show} onHide={handleClose} {...props} style={{backgroundColor:"black",color:"#fff",width:"50%"}}>
+        <Offcanvas autoFocus={false} enforceFocus={false} show={show} onHide={handleClose} {...props} style={{backgroundColor:"black",color:"#fff",width:"50%"}}>
           <Offcanvas.Header closeButton closeVariant="white" style={{backgroundColor:"black"}}>
             <Offcanvas.Title>Menu</Offcanvas.Title>
           </Offcanvas.Header>
           <Offcanvas.Body style={{display:"flex",flexDirection:"column"}}>
               <BrowserRouter>
-                    <Link style={{textDecoration:'none',color:'yellow',paddingTop:'10px'}} to= {{pathname:"/", hash:"#"}} smooth reloadDocument={true}>Home</Link>
-                    <Link style={{textDecoration:'none',color:'yellow',paddingTop:'10px'}} to={{pathname:"/", hash:"#about"}} smooth reloadDocument={true}>About</Link>
-                    <Link style={{textDecoration:'none',color:'yellow',paddingTop:'10px'}} to= {{pathname:"/", hash:"#secJoin"}} smooth reloadDocument={true}>Join Us</Link>
-                    <Link style={{textDecoration:'none',color:'yellow',paddingTop:'10px'}} to= {{pathname:"/", hash:"#slides"}} smooth reloadDocument={true}>Events</Link>
-                    <Link style={{textDecoration:'none',color:'yellow',paddingTop:'10px'}} to= {{pathname:"/", hash:"#contactUs"}} smooth reloadDocument={true}>Contact Us</Link>                    
+                    <Link style={{textDecoration:'none',color:'yellow',paddingTop:'10px'}} to= {{pathname:"/", hash:"#"}} smooth reloadDocument={true} onClick={handleClose} >Home</Link>
+                    <Link style={{textDecoration:'none',color:'yellow',paddingTop:'10px'}} to={{pathname:"/", hash:"#about"}} smooth reloadDocument={true} onClick={handleClose} >About</Link>
+                    <Link style={{textDecoration:'none',color:'yellow',paddingTop:'10px'}} to= {{pathname:"/", hash:"#secJoin"}} smooth reloadDocument={true} onClick={handleClose} >Join Us</Link>
+                    <Link style={{textDecoration:'none',color:'yellow',paddingTop:'10px'}} to= {{pathname:"/", hash:"#slides"}} smooth reloadDocument={true} onClick={handleClose} >Events</Link>
+                    <Link style={{textDecoration:'none',color:'yellow',paddingTop:'10px'}} to= {{pathname:"/", hash:"#contactUs"}} smooth reloadDocument={true} onClick={handleClose} >Contact Us</Link>                    
               </BrowserRouter>
           </Offcanvas.Body>
         </Offcanvas>
