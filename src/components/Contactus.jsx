@@ -137,6 +137,8 @@ const ContactUs = () => {
                   <p>
                     Rotaract Club Room,
                     <br />
+                    Beside BIT Canteen,
+                    <br />
                     BIT SINDRI Campus <br />
                     Dhanbad
                   </p>
