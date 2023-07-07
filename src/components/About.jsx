@@ -38,7 +38,7 @@ const About = ()=>{
                     <hr className='disp'></hr>
                 </div>
                 <div className='flex cen'>
-                        <h1 className='stat__num'><CountUp end={36} delay={0.5} enableScrollSpy='true'></CountUp>
+                        <h1 className='stat__num'><CountUp end={40} delay={0.5} enableScrollSpy='true'></CountUp>
                         </h1>
                     <h3 className='subhead stat__cat'>Projects Completed</h3>
                     <hr className='disp'></hr>
