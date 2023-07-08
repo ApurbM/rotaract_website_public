@@ -128,8 +128,8 @@ export const postBearers = [
         LinkdeIn:'https://www.linkedin.com/in/aditya-kumar-911000235',
     },
     
-
-
+    
+    
 ]
 export const categories = [
     {
@@ -154,108 +154,108 @@ export const categories = [
 export const rotoEvents=[
     {
         id:1,
-        date:"10th April, 2022",
-        name:"Spreading Smiles",
-        desc:"On the auspicious occasion of Ram Navami, Rotaract club of BIT Sindri successfully completed its first offline event after the pandemic, Spreading Smiles, where clothes and stationary were distributed among the needy. The distribution of clothes and stationary took place in Motinagar, Sindri. Morethan 150 clothes were distributed among 75+ beneficiaries.",
-        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366566/rotoract/events/IMG_20220410_111511_h9vluz.jpg"
-    },
-    {
-        id:2,
-        date:"28th April, 2022",
-        name:"Rudrabhishek Puja",
-        desc:"Carrying on the traditions, Rotaract club of BIT Sindri performed Rudrabhishek Puja at Baba Thaneshwar Bhootnath Mandir, BIT Sindri, on 28th April, 2022. All the rituals were performed in accordance with the instructions of the priestof the temple. The ceremony ended with the chanting of Rudrashtakam, Yagya, followed by Aarti. On completion of the puja ceremony, offerings were distributed among all the devotees present there. May Lord Shiva shower his blessings on all of us and help us continue the work we do for the society.",
-        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366529/rotoract/events/1683295461664_fwvbdw.jpg"
-    },
-    {
-        id:3,
-        date:"12th June, 2022",
-        name:"World Against Child Labour Awareness Campaign",
-        desc:"Ensuring support and to spread awareness, Rotaract Club of BIT Sindri showed it's concern by pasting posters around Hostel premises, canteen, main gate and near by shops of college, on 12th June, 2022. The posters were designed to make children aware of education and progress by not making them work. With the theme of 2022 Universal Social Protection to End Child Labour, let's pay attention on the global extent of child labour and make efforts needed to eliminate it.",
-        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366528/rotoract/events/IMG_20230621_160915_wnnece.jpg"
-    },
-    {
-        id:4,
-        date:"14th June, 2022",
-        name:"Anushilan 2.0, 2022",
-        desc:"ANUSHILAN 2.0 was an enthralling event. It was a half an hour quiz conducted on 14th June, 2022 at 7 pm on google form platform. We saw astaggering participation of 229 students, not only from BIT SINDRI, but from other colleges as well. The winners were awarded with prizes and certificates.",
-        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366529/rotoract/events/IMG_20230621_154745_uezygf.jpg"
-    },
-    {
-        id:5,
-        date:"17th June, 2022",
-        name:"Blood Donation Camp",
-        desc:"On 17th of June 2022, volunteers of Rotaract Club of BIT Sindri volunteered in Blood Donation Camp which was held at Jivan Jyoti School, Dhanbad for the people who were in need of it. Volunteers of Rotaract Club of Sindri served the people who have donated the blood, they have helped them to have a refreshment like water, fruits so that they can't feel more weakness. This event was successfully completed.",
-        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366535/rotoract/events/IMG-20220617-WA0004-01_impvvz.jpg"
-    },
-    {
-        id:6,
-        date:"1st July, 2022",
-        name:"Plantation Drive",
-        desc:"The members of Rotaract club of BIT Sindri welcome the new beginning, the new era, the transformation and the new Rota Year together as one by Planting a sapling in the irrespective localities on Friday 1st July 2022. The last year, we went Beyond the limit and now, we believe that together everyone achieves more.",
-        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366531/rotoract/events/IMG_20230621_155020_fj72wz.jpg"
-    },
-    {
-        id:7,
-        date:"20th July, 2022",
-        name:"International Chess Day",
-        desc:"Like every year, the members of Rotaract club of BIT Sindri celebrated International Chess Day on 20th July 2022 by dressing themselves in black and white attire to represent it as a tussle of life.",
-        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366531/rotoract/events/IMG_20230621_154928_kowajg.png"
-    },
-    {
-        id:8,
-        date:"15th August, 2022",
-        name:"Flag Hoisting on Independence Day",
-        desc:"Rotaract Club of BIT Sindri paid tribute to the freedom fighters of India by hoisting the national flag and remebering their valourand hardships to fulfill the dream of an independent nation with the theme of 'Har Ghar Tirange' to commemorate 75 years of independence.",
-        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366596/rotoract/events/IMG_20230126_084408_rzpamp.jpg"
-    },
-    {
-        id:9,
-        date:"3rd September, 2022",
-        name:"Mega Limb Camp",
-        desc:"On 3rd September 2022, the members of Rotaract Club of BIT Sindri volunteered in the 3 day Mega Limb Project 'उम्मी द की कि रण' from 2-4 September organised by Rotary Dhanbad at Jeevan Jyoti Sansthan, Dhanbad. With suitable measures, installations of prosthetic limbs were done. Some food stuffs were also distributed among the beneficiaries. After getting the new limb, the shine of happiness was clearly visible on their faces.",
-        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366553/rotoract/events/IMG20230226092402_g2qxeo.jpg"
-    },
-    {
-        id:10,
         date:"25th September,2022",
         name:"Sanitary Pad Distribution",
         desc:"On the auspicious occasion of Kalash Sthapna, the members of Rotaract Club of BIT Sindri organised an event for 'Raising awareness about Menstrual Hygiene and Free Sanitary Pads Distribution'. In this event, more than 1000 pads were distributed among the girls of class 7th to12th of DAV High School, Pathardih and Mother Teresa High School, Baliapur.",
         img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366560/rotoract/events/SAVE_20230621_163837_al8pjd.jpg"
     },
     {
-        id:11,
-        date:"24th October,2022",
-        name:"Mudita",
-        desc:"To bring smiles on local vendor's faces, Rotaract club of BIT Sindri came up with an initiative called 'MUDITA'. Donating clothes, sweets, and candles and helping local artisans and vendors by purchasing earthen oil lamps among others so that they too can light their houses during Deepavali.",
-        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366543/rotoract/events/IMG_20230621_155849_ztfidq.png"
-    },
-    {
-        id:12,
+        id:2,
         date:"15th-17th November,2022",
         name:"Eye Relief Camp",
         desc:"Rotaract Club of BIT Sindri successfully concluded its signature event, the EyeRelief Camp, on November 17, 2022.The three-day programme, which was sponsored by SAIL, went off without a hitch at the Common Health Centre at Gaushala, Sindri. The registration of the patients began on 15th November, the first day of the event, which was inaugurated by SAIL executives Aditya Kumar Singh and Vidya Bhushan Pandey. On the second day of the camp, cataract operations were performed on over 58 patients. The beneficiaries were not only from Sindri, but also from Dhanbad as well.",
         img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366593/rotoract/events/IMG_20221117_115242-01_jddzby.jpg"
     },
     {
+        id:3,
+        date:"18th December,2022",
+        name:"Eye Checkup Camp",
+        desc:"After the successful completion of 55th Eye Relief Camp, the Rotaract Club of BIT SINDRI organized a free Eye Checkup Camp on 18thDecember 2022 for patients treated with Cataract at the Common Health Centre, Gaushala. The members of the Rotaract Club were present for guiding and helping the patients in the camp. Mr. Ranjeet Singh, Secretary of Rotary Club, Sindri graced the occasion. The members were all so pleased to receive blessings from the patients.",
+        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366530/rotoract/events/IMG_20230621_154811_dedwyl.png"
+    },
+    {
+        id:4,
+        date:"10th April, 2022",
+        name:"Spreading Smiles",
+        desc:"On the auspicious occasion of Ram Navami, Rotaract club of BIT Sindri successfully completed its first offline event after the pandemic, Spreading Smiles, where clothes and stationary were distributed among the needy. The distribution of clothes and stationary took place in Motinagar, Sindri. Morethan 150 clothes were distributed among 75+ beneficiaries.",
+        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366566/rotoract/events/IMG_20220410_111511_h9vluz.jpg"
+    },
+    {
+        id:5,
+        date:"28th April, 2022",
+        name:"Rudrabhishek Puja",
+        desc:"Carrying on the traditions, Rotaract club of BIT Sindri performed Rudrabhishek Puja at Baba Thaneshwar Bhootnath Mandir, BIT Sindri, on 28th April, 2022. All the rituals were performed in accordance with the instructions of the priestof the temple. The ceremony ended with the chanting of Rudrashtakam, Yagya, followed by Aarti. On completion of the puja ceremony, offerings were distributed among all the devotees present there. May Lord Shiva shower his blessings on all of us and help us continue the work we do for the society.",
+        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366529/rotoract/events/1683295461664_fwvbdw.jpg"
+    },
+    {
+        id:6,
+        date:"12th June, 2022",
+        name:"World Against Child Labour Awareness Campaign",
+        desc:"Ensuring support and to spread awareness, Rotaract Club of BIT Sindri showed it's concern by pasting posters around Hostel premises, canteen, main gate and near by shops of college, on 12th June, 2022. The posters were designed to make children aware of education and progress by not making them work. With the theme of 2022 Universal Social Protection to End Child Labour, let's pay attention on the global extent of child labour and make efforts needed to eliminate it.",
+        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366528/rotoract/events/IMG_20230621_160915_wnnece.jpg"
+    },
+    {
+        id:7,
+        date:"17th June, 2022",
+        name:"Blood Donation Camp",
+        desc:"On 17th of June 2022, volunteers of Rotaract Club of BIT Sindri volunteered in Blood Donation Camp which was held at Jivan Jyoti School, Dhanbad for the people who were in need of it. Volunteers of Rotaract Club of Sindri served the people who have donated the blood, they have helped them to have a refreshment like water, fruits so that they can't feel more weakness. This event was successfully completed.",
+        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366535/rotoract/events/IMG-20220617-WA0004-01_impvvz.jpg"
+    },
+    {
+        id:8,
+        date:"1st July, 2022",
+        name:"Plantation Drive",
+        desc:"The members of Rotaract club of BIT Sindri welcome the new beginning, the new era, the transformation and the new Rota Year together as one by Planting a sapling in the irrespective localities on Friday 1st July 2022. The last year, we went Beyond the limit and now, we believe that together everyone achieves more.",
+        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366531/rotoract/events/IMG_20230621_155020_fj72wz.jpg"
+    },
+    {
+        id:9,
+        date:"20th July, 2022",
+        name:"International Chess Day",
+        desc:"Like every year, the members of Rotaract club of BIT Sindri celebrated International Chess Day on 20th July 2022 by dressing themselves in black and white attire to represent it as a tussle of life.",
+        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366531/rotoract/events/IMG_20230621_154928_kowajg.png"
+    },
+    {
+        id:10,
+        date:"15th August, 2022",
+        name:"Flag Hoisting on Independence Day",
+        desc:"Rotaract Club of BIT Sindri paid tribute to the freedom fighters of India by hoisting the national flag and remebering their valourand hardships to fulfill the dream of an independent nation with the theme of 'Har Ghar Tirange' to commemorate 75 years of independence.",
+        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366596/rotoract/events/IMG_20230126_084408_rzpamp.jpg"
+    },
+    {
+        id:11,
+        date:"3rd September, 2022",
+        name:"Mega Limb Camp",
+        desc:"On 3rd September 2022, the members of Rotaract Club of BIT Sindri volunteered in the 3 day Mega Limb Project 'उम्मी द की कि रण' from 2-4 September organised by Rotary Dhanbad at Jeevan Jyoti Sansthan, Dhanbad. With suitable measures, installations of prosthetic limbs were done. Some food stuffs were also distributed among the beneficiaries. After getting the new limb, the shine of happiness was clearly visible on their faces.",
+        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366553/rotoract/events/IMG20230226092402_g2qxeo.jpg"
+    },
+    {
+        id:12,
+        date:"24th October,2022",
+        name:"Mudita",
+        desc:"To bring smiles on local vendor's faces, Rotaract club of BIT Sindri came up with an initiative called 'MUDITA'. Donating clothes, sweets, and candles and helping local artisans and vendors by purchasing earthen oil lamps among others so that they too can light their houses during Deepavali.",
+        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366543/rotoract/events/IMG_20230621_155849_ztfidq.png"
+    },
+    {
         id:13,
+        date:"14th June, 2022",
+        name:"Anushilan 2.0, 2022",
+        desc:"ANUSHILAN 2.0 was an enthralling event. It was a half an hour quiz conducted on 14th June, 2022 at 7 pm on google form platform. We saw astaggering participation of 229 students, not only from BIT SINDRI, but from other colleges as well. The winners were awarded with prizes and certificates.",
+        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366529/rotoract/events/IMG_20230621_154745_uezygf.jpg"
+    },
+    {
+        id:14,
         date:"27th November,2022",
         name:"Vivartan",
         desc:"It is the same show, characters and responsibilities have the same glow, just the faces are getting switched. 'VIVARTAN: Change Over Day' - The Post Installation Ceremony has announced its arrival. The day has arrived when the post holders will retire and start a new journey in life. It is now the time to welcome the next generation of leaders. New faces, new energy but the same motto of serving.",
         img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366547/rotoract/events/IMG_20221127_124107_sx4juq.jpg"
     },
     {
-        id:14,
+        id:15,
         date:"3rd December,2022",
         name:"Awareness Rally on World Disability Day",
         desc:"December 3 is celebrated as World Disability Day and is about promoting the rights and well-being of persons with disabilities at every level of society. On this day, the members of Rotaract Club of BIT Sindri volunteered in Walk to Freedom Rally organised by Rotary Club of Dhanbad with the special children of Jeevan Jyoti School and Blind School of Dhanbad which started from Jeevan Jyoti School. The rally began after lighting of candle and speech by District Commisioner, Shri Sandeep Singh and Circle Officer of Dhanbad, followed by the National Anthem and dance performance performed by the special children.",
         img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366543/rotoract/events/IMG_20221203_115555_nmu7po.jpg"
-    },
-    {
-        id:15,
-        date:"18th December,2022",
-        name:"Eye Checkup Camp",
-        desc:"After the successful completion of 55th Eye Relief Camp, the Rotaract Club of BIT SINDRI organized a free Eye Checkup Camp on 18thDecember 2022 for patients treated with Cataract at the Common Health Centre, Gaushala. The members of the Rotaract Club were present for guiding and helping the patients in the camp. Mr. Ranjeet Singh, Secretary of Rotary Club, Sindri graced the occasion. The members were all so pleased to receive blessings from the patients.",
-        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366530/rotoract/events/IMG_20230621_154811_dedwyl.png"
     },
     {
         id:16,
