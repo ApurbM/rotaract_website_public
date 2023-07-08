@@ -303,7 +303,7 @@ export const rotoEvents=[
         id:22,
         date:"18th June, 2023",
         name:"Snehan",
-        desc:"This Father's Day, The Rotaract Club is coming up with SNEHAN, an extraordinary event for this spectacular occasion. But here's the catch, every click brings forth something meaningful supporting a mysterious cause that can uplift lives discreetly.",
+        desc:"This Father's Day, The Rotaract Club came up with SNEHAN, an extraordinary event for this spectacular occasion. Every click brings forth something meaningful supporting a mysterious cause that can uplift lives discreetly.",
         img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366537/rotoract/events/Final-snehan-2_vyeuey.png"
     },
 ]
