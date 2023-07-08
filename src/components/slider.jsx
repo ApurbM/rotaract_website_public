@@ -60,13 +60,13 @@ align-items:center;
 
 const Head = styled.h1`
   color:white;
-  font-size:3.5rem;
+  font-size:4rem;
   font-family: Courgette;
   align-items: center;
   align-self: center;
   text-align: center;
   padding-top: 40px;
-  ${mobile({ fontSize:'1.5rem'})}
+  ${mobile({ fontSize:'2.5rem'})}
 `
 const Card= styled.div`
     background-image: url(${props=>props.img});
