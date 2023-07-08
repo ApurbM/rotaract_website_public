@@ -24,6 +24,11 @@
   position: absolute;
   text-align: left;
   font-family: Montserrat;
+  text-shadow: 4px 4px 4px #000000;
+  /* color: black;
+  -webkit-text-fill-color: black;
+  -webkit-text-stroke-width: 0.3px;
+  -webkit-text-stroke-color: white; */
   margin-bottom: -30px;
   padding: 20px;
 }
@@ -104,5 +109,8 @@ h2 {
     }
     .icons{
       width: 70vw;
+    }
+    .post{
+      font-size: 17px;
     }
 }
