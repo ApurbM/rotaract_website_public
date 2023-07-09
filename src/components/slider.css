@@ -15,7 +15,7 @@
   height: 100%;
   width: 100%;
   top: 0;
-  background: linear-gradient(to top, rgba(28, 171, 238, 0.3), rgba(253, 252, 252, 0.21));
+  background: linear-gradient(to top, rgba(28, 171, 238, 0.7), rgba(253, 252, 252, 0.21));
   color: white;
 }
 
@@ -24,11 +24,6 @@
   position: absolute;
   text-align: left;
   font-family: Montserrat;
-  text-shadow: 4px 4px 4px #000000;
-  /* color: black;
-  -webkit-text-fill-color: black;
-  -webkit-text-stroke-width: 0.3px;
-  -webkit-text-stroke-color: white; */
   margin-bottom: -30px;
   padding: 20px;
 }
@@ -60,7 +55,7 @@ h2 {
   font-size: 25px;
   size:40px;
   margin-bottom: 20px;
-  color: white;
+  color: rgb(202, 215, 226);
   transition: 0.3s;
 }
 
@@ -109,8 +104,5 @@ h2 {
     }
     .icons{
       width: 70vw;
-    }
-    .post{
-      font-size: 17px;
     }
 }
