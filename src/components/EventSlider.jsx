@@ -43,6 +43,7 @@ const Slide = styled.div`
   display: flex;
   justify-content: space-evenly;
   align-items: center;
+  ${mobile({ height:"auto",marginBottom:"150px" })}
 `;
 const ImageContainer = styled.div`
   height: 100%;
@@ -55,7 +56,7 @@ const Image = styled.img`
   position: relative; 
   top:30px;
   padding-left: 10px;
-  ${mobile({ maxHeight:"125px" })}
+  ${mobile({ maxHeight:"250px",paddingLeft:"0px",top:"0px" })}
 `;
 const InfoContainer = styled.div`
   flex: 1;
@@ -66,16 +67,16 @@ const Title = styled.h1`
   font-family: Montserrat;
   color: white;
   font-weight: bold;
-  ${mobile({ fontSize:"20px",position:"relative",bottom:"30px" })}
+  ${mobile({ fontSize:"20px",position:"relative" })}
 `;
 const Desc = styled.p`
-  margin: 50px 0px;
+  margin: 30px 0px;
   font-size: 15px;
   font-weight: 500;
   font-family: Montserrat;
   letter-spacing: 3px;
   color: white;
-  ${mobile({ fontSize:"10px",position:"relative",bottom:"60px",maxHeight:"300px",overflowY:"hidden" })}
+  ${mobile({ fontSize:"10px",position:"relative",maxHeight:"300px",overflowY:"hidden" })}
 `;
 const Cards = styled.div`
     width:70%;
@@ -84,7 +85,7 @@ const Cards = styled.div`
     box-shadow: 0 10px 20px black;
     height:550px;
     background-color: rgba(28, 104, 139, 0.7);
-    ${mobile({ flexDirection: "column" })}
+    ${mobile({ flexDirection: "column",height:"auto" })}
 `
 const EventWrapper = styled.div`
   background-size: 100px 50px;
@@ -92,22 +93,22 @@ const EventWrapper = styled.div`
 `
 const Head = styled.h1`
   color:white;
-  font-size:5rem;
+  font-size:3.5rem;
   font-family: Courgette;
   align-items: center;
   align-self: center;
   text-align: center;
   padding-top: 40px;
-  ${mobile({ fontSize:'3rem'})}
+  ${mobile({ fontSize:'1.5rem'})}
 `
 
 const EventSlider = () => {
   const [slideIndex, setSlideIndex] = useState(0);
   const handleClick = (direction) => {
     if (direction === "left") {
-      setSlideIndex(slideIndex > 0 ? slideIndex - 1 : 21);
+      setSlideIndex(slideIndex > 0 ? slideIndex - 1 : 20);
     } else {
-      setSlideIndex(slideIndex < 21 ? slideIndex + 1 : 0);
+      setSlideIndex(slideIndex < 20 ? slideIndex + 1 : 0);
     }
   };
   return (
