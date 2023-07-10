@@ -50,9 +50,9 @@ const ImageContainer = styled.div`
 `;
 const Image = styled.img`
   height: 80%;
-  min-width:367;
+  // min-width:70%;
   object-fit: cover;
-  position: relative;
+  position: relative; 
   top:30px;
   padding-left: 10px;
   ${mobile({ maxHeight:"125px" })}
