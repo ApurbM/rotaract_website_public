@@ -8,8 +8,8 @@
   background-image: url("https://xp.io/storage/15pewlWA.jpg");
 }
 .post{
-  font-size: 20px;
-  width:180px;
+  font-size: 25px;
+  width:280px;
 }
 .gradient {
   height: 100%;
@@ -23,22 +23,21 @@
   bottom: -5vh;
   position: absolute;
   text-align: left;
-  font-family: Montserrat;
+  font-family: Ubuntu;
   margin-bottom: -30px;
   padding: 20px;
   color: black;
   -webkit-text-fill-color: black; /* Will override color (regardless of order) */
-  -webkit-text-stroke-width: 1px;
+  -webkit-text-stroke-width: 0.5px;
   -webkit-text-stroke-color: white;
   text-shadow: 4px 4px 4px #000000;
 }
 
-h2 {
+.Name {
   position:relative;
-  font-family: Montserrat;
+  font-family: Ubuntu;
   text-align: left;
-  font-size: 40px;
-  letter-spacing: -1px;
+  font-size: 35px;
 }
 
 .details {
@@ -60,12 +59,12 @@ h2 {
   font-size: 25px;
   size:40px;
   margin-bottom: 20px;
-  color: white;
+  color: black;
   transition: 0.3s;
 }
 
 .icon:hover {
-  color: blue;
+  color: royalblue;
 }
 
 @media screen and(min-width:200px) {
@@ -73,7 +72,7 @@ h2 {
       height: 350px;
       width: 200px;
   }
-  h2 {
+  .Name {
       font-size: x-large;
   }
   .icons i {
@@ -109,5 +108,11 @@ h2 {
     }
     .icons{
       width: 70vw;
+    }
+    .Name{
+      font-size: 30px;
+    }
+    .post{
+      width: 200px;
     }
 }

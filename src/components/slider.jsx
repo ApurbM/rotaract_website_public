@@ -98,8 +98,8 @@ const Slides = () => {
         <Card className="containr" img={item.img}>
             <div className="gradient">
                 <div className="content">
-                <h2>
-                        {item.name}</h2>
+                <div className="Name">
+                        {item.name}</div>
                     <div className='icons'>
                         <div>
                         <p className='post'>{item.post}</p>
