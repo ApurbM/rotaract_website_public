@@ -2,7 +2,7 @@
     padding-top: 14.2rem;
     padding-bottom: 9rem;
     background-color: #005bc5;
-    color: aliceblue;
+    color: white;
     position: relative;
     width:100vw;
     font-family: 'Roboto Slab', serif;
@@ -87,7 +87,7 @@
         display:block;
     }
     .content__about{
-        padding:40px 50px;
+        padding:40px 30px;
         text-align: center; 
     }
 }

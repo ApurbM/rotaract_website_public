@@ -136,9 +136,11 @@ const ContactUs = () => {
                   <h5>Where to Find Us</h5>
                   <p>
                     Rotaract Club Room,
-                    <br />
-                    BIT SINDRI Campus <br />
-                    Dhanbad
+                    <br/>
+                    Beside BIT Canteen,
+                    <br/>
+                    BIT SINDRI Campus, <br/>
+                    Dhanbad - 828123
                   </p>
                 </div>
                 <div className="cinfo">
@@ -153,7 +155,7 @@ const ContactUs = () => {
                 <div className="cinfo">
                   <h5>Call Us At</h5>
                   <p>
-                    Phone: (+91) 9523318299
+                    Phone: (+91) 9523318299<br/>(+91) 6201452935
                     <br />
                   </p>
                 </div>

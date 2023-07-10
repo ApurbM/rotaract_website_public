@@ -67,14 +67,14 @@ const Title = styled.h1`
   font-family: Montserrat;
   color: white;
   font-weight: bold;
-  ${mobile({ fontSize:"20px",position:"relative" })}
+  ${mobile({ fontSize:"25px",position:"relative" })}
 `;
 const Desc = styled.p`
   margin: 30px 0px;
   font-size: 15px;
   font-weight: 500;
   font-family: Montserrat;
-  letter-spacing: 3px;
+  letter-spacing: 2px;
   color: white;
   ${mobile({ fontSize:"10px",position:"relative",maxHeight:"300px",overflowY:"hidden" })}
 `;
@@ -99,7 +99,7 @@ const Head = styled.h1`
   align-self: center;
   text-align: center;
   padding-top: 40px;
-  ${mobile({ fontSize:'1.5rem'})}
+  ${mobile({ fontSize:'2.5rem'})}
 `
 
 const EventSlider = () => {

@@ -66,7 +66,7 @@ const Head = styled.h1`
   align-self: center;
   text-align: center;
   padding-top: 40px;
-  ${mobile({ fontSize:'1.5rem'})}
+  ${mobile({ fontSize:'2.5rem'})}
 `
 const Card= styled.div`
     background-image: url(${props=>props.img});
