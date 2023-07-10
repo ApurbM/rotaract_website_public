@@ -70,7 +70,7 @@ const Title = styled.h1`
   ${mobile({ fontSize:"20px",position:"relative" })}
 `;
 const Desc = styled.p`
-  margin: 50px 0px;
+  margin: 30px 0px;
   font-size: 15px;
   font-weight: 500;
   font-family: Montserrat;
@@ -106,9 +106,9 @@ const EventSlider = () => {
   const [slideIndex, setSlideIndex] = useState(0);
   const handleClick = (direction) => {
     if (direction === "left") {
-      setSlideIndex(slideIndex > 0 ? slideIndex - 1 : 21);
+      setSlideIndex(slideIndex > 0 ? slideIndex - 1 : 20);
     } else {
-      setSlideIndex(slideIndex < 21 ? slideIndex + 1 : 0);
+      setSlideIndex(slideIndex < 20 ? slideIndex + 1 : 0);
     }
   };
   return (

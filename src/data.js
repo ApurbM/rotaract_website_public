@@ -223,13 +223,6 @@ export const rotoEvents=[
         img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366596/rotoract/events/IMG_20230126_084408_rzpamp.jpg"
     },
     {
-        id:11,
-        date:"3rd September, 2022",
-        name:"Mega Limb Camp",
-        desc:"On 3rd September 2022, the members of Rotaract Club of BIT Sindri volunteered in the 3 day Mega Limb Project 'उम्मी द की कि रण' from 2-4 September organised by Rotary Dhanbad at Jeevan Jyoti Sansthan, Dhanbad. With suitable measures, installations of prosthetic limbs were done. Some food stuffs were also distributed among the beneficiaries. After getting the new limb, the shine of happiness was clearly visible on their faces.",
-        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366553/rotoract/events/IMG20230226092402_g2qxeo.jpg"
-    },
-    {
         id:12,
         date:"24th October,2022",
         name:"Mudita",
@@ -254,7 +247,7 @@ export const rotoEvents=[
         id:15,
         date:"3rd December,2022",
         name:"Awareness Rally on World Disability Day",
-        desc:"December 3 is celebrated as World Disability Day and is about promoting the rights and well-being of persons with disabilities at every level of society. On this day, the members of Rotaract Club of BIT Sindri volunteered in Walk to Freedom Rally organised by Rotary Club of Dhanbad with the special children of Jeevan Jyoti School and Blind School of Dhanbad which started from Jeevan Jyoti School. The rally began after lighting of candle and speech by District Commisioner, Shri Sandeep Singh and Circle Officer of Dhanbad, followed by the National Anthem and dance performance performed by the special children.",
+        desc:"December 3 is celebrated as World Disability Day and is about promoting the rights and well-being of persons with disabilities at every level of society. On this day, the members of Rotaract Club of BIT Sindri volunteered in Walk to Freedom Rally organised by Rotary Club of Dhanbad with the special children of Jeevan Jyoti School and Blind School of Dhanbad which started from Jeevan Jyoti School. The rally began after lighting of candle and speech by District Commisioner, Shri Sandeep Singh and Circle Officer of Dhanbad.",
         img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366543/rotoract/events/IMG_20221203_115555_nmu7po.jpg"
     },
     {
