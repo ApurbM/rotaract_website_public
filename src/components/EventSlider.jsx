@@ -76,7 +76,7 @@ const Desc = styled.p`
   font-family: Montserrat;
   letter-spacing: 2px;
   color: white;
-  ${mobile({ fontSize:"10px",position:"relative",maxHeight:"300px",overflowY:"hidden" })}
+  ${mobile({ fontSize:"10px",position:"relative",maxHeight:"300px",overflowY:"scroll" })}
 `;
 const Cards = styled.div`
     width:70%;
@@ -93,7 +93,7 @@ const EventWrapper = styled.div`
 `
 const Head = styled.h1`
   color:white;
-  font-size:3.5rem;
+  font-size:4rem;
   font-family: Courgette;
   align-items: center;
   align-self: center;

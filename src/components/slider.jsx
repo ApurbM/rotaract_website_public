@@ -60,7 +60,7 @@ align-items:center;
 
 const Head = styled.h1`
   color:white;
-  font-size:3.5rem;
+  font-size: 4rem;
   font-family: Courgette;
   align-items: center;
   align-self: center;

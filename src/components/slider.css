@@ -15,7 +15,7 @@
   height: 100%;
   width: 100%;
   top: 0;
-  background: linear-gradient(to top, rgba(28, 171, 238, 0.1), rgba(253, 252, 252, 0.21));
+  /* background: linear-gradient(to top, rgba(28, 171, 238, 0.1), rgba(253, 252, 252, 0.21)); */
   color: white;
 }
 
@@ -26,7 +26,10 @@
   font-family: Montserrat;
   margin-bottom: -30px;
   padding: 20px;
-  color: white;
+  color: black;
+  -webkit-text-fill-color: black; /* Will override color (regardless of order) */
+  -webkit-text-stroke-width: 1px;
+  -webkit-text-stroke-color: white;
   text-shadow: 4px 4px 4px #000000;
 }
 
@@ -61,9 +64,9 @@ h2 {
   transition: 0.3s;
 }
 
-/* .icons i:hover {
-  color: white;
-} */
+.icon:hover {
+  color: blue;
+}
 
 @media screen and(min-width:200px) {
   .container {

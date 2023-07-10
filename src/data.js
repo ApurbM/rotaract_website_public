@@ -223,77 +223,77 @@ export const rotoEvents=[
         img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366596/rotoract/events/IMG_20230126_084408_rzpamp.jpg"
     },
     {
-        id:12,
+        id:11,
         date:"24th October,2022",
         name:"Mudita",
         desc:"To bring smiles on local vendor's faces, Rotaract club of BIT Sindri came up with an initiative called 'MUDITA'. Donating clothes, sweets, and candles and helping local artisans and vendors by purchasing earthen oil lamps among others so that they too can light their houses during Deepavali.",
         img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366543/rotoract/events/IMG_20230621_155849_ztfidq.png"
     },
     {
-        id:13,
-        date:"14th June, 2022",
-        name:"Anushilan 2.0, 2022",
-        desc:"ANUSHILAN 2.0 was an enthralling event. It was a half an hour quiz conducted on 14th June, 2022 at 7 pm on google form platform. We saw astaggering participation of 229 students, not only from BIT SINDRI, but from other colleges as well. The winners were awarded with prizes and certificates.",
-        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366529/rotoract/events/IMG_20230621_154745_uezygf.jpg"
-    },
-    {
-        id:14,
+        id:12,
         date:"27th November,2022",
         name:"Vivartan",
         desc:"It is the same show, characters and responsibilities have the same glow, just the faces are getting switched. 'VIVARTAN: Change Over Day' - The Post Installation Ceremony has announced its arrival. The day has arrived when the post holders will retire and start a new journey in life. It is now the time to welcome the next generation of leaders. New faces, new energy but the same motto of serving.",
         img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366547/rotoract/events/IMG_20221127_124107_sx4juq.jpg"
     },
     {
-        id:15,
+        id:13,
         date:"3rd December,2022",
         name:"Awareness Rally on World Disability Day",
         desc:"December 3 is celebrated as World Disability Day and is about promoting the rights and well-being of persons with disabilities at every level of society. On this day, the members of Rotaract Club of BIT Sindri volunteered in Walk to Freedom Rally organised by Rotary Club of Dhanbad with the special children of Jeevan Jyoti School and Blind School of Dhanbad which started from Jeevan Jyoti School. The rally began after lighting of candle and speech by District Commisioner, Shri Sandeep Singh and Circle Officer of Dhanbad.",
         img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366543/rotoract/events/IMG_20221203_115555_nmu7po.jpg"
     },
     {
-        id:16,
+        id:14,
         date:"26th January,2023",
         name:"Republic Day",
         desc:"The Rotaract Club of BIT Sindri paid tribute to the makers of our nation by hoisting the national flag and remembering their contribution to our Republic India. All the members celebrated the 74th Republic Day under the theme of Jan Bhagidari.",
         img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366593/rotoract/events/IMG_20220815_084428_k911r3.jpg"
     },
     {
-        id:17,
+        id:15,
         date:"26th January,2023",
         name:"Saraswati Puja",
         desc:"The Rotaract club of BIT Sindri celebrated Vasant Panchami with the students of the college. We performed Saraswati Puja in our club room on January 26 and 27, 2023, that was beautifully hand decorated by the club members. On the 26th, we performed all rituals according to the instructions of the priest. After the puja, offerings were distributed among the devotees present there. The next day, on the 27th, Hawan was organised, and in the evening, we bid farewell to the idol with a beautiful and grand celebration with colours.",
         img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366583/rotoract/events/IMG_20230126_124450-1_spvmxm.jpg"
     },
     {
-        id:18,
+        id:16,
         date:"26th February,2023",
         name:"Limb Camp",
         desc:"The members of the Rotaract club of BIT Sindri volunteered at a welfare mechanical limb camp organised by Rotary Dhanbad on February 26 atJeevan Jyoti School in Dhanbad. The limb fitting was done in different steps: photo in, fitting, training, counselling, and photo out. Our task was to guide them and see that all the procedures were done correctly. The beneficiaries were happy to be able to use their hands and do all the things they wanted to. We were happy to see their smiles and excitement, and the blessings we received made us feel so proud.",
         img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366547/rotoract/events/IMG20230226093217_xsxsgd.jpg"
     },
     {
-        id:19,
+        id:17,
         date:"8th March, 2023",
         name:"International Women's Day",
         desc:"The Rotaract Club of BIT Sindri celebrated international women's day on 8th march 2023 by honoring achievements of women in our life. Members of our club prepared a video message, delivering a beautiful poems and quotes dedicated to women. Later it was posted on our social media handles.",
         img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366586/rotoract/events/IMG_20230621_155412_uunlvf.png"
     },
     {
-        id:20,
+        id:18,
+        date:"14th June, 2022",
+        name:"Anushilan 2.0, 2022",
+        desc:"ANUSHILAN 2.0 was an enthralling event. It was a half an hour quiz conducted on 14th June, 2022 at 7 pm on google form platform. We saw astaggering participation of 229 students, not only from BIT SINDRI, but from other colleges as well. The winners were awarded with prizes and certificates.",
+        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366529/rotoract/events/IMG_20230621_154745_uezygf.jpg"
+    },
+    {
+        id:19,
         date:"1st May,2023",
         name:"Rudrabhishek Puja",
         desc:"Carrying on with our traditions, the Rotaract club of BIT Sindri performed Rudrabhishek Puja in Baba Thaneshwar Bhootnath Mandir, BIT Sindri, on May 1, 2023.Under the guidance of the priest, all rituals were practiced by the members. The ceremony was followed by the chanting of mantras, hawan, and Pushpanjali. After the puja, offerings were distributed among the devotees. Rudrabhishek Puja is performed to alleviate one's sufferings and bring prosperity to one's family.",
         img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366529/rotoract/events/1683295461664_fwvbdw.jpg"
     },
     {
-        id:21,
+        id:20,
         date:"12th June, 2023",
         name:"World Against Child Labour Awareness Campaign",
         desc:"Small hand can handle a pen better. Lend your support to end child labour.Child labour is the exploitation of children who are deprived of their childhood by work. This prevents them from attending school and causes physical, mental and social harm.Taking an initiative to stop this trauma, Rotaract Club of BIT Sindri is spreading awareness by pinning posters at different cities of Jharkhand. The posters were designed to make people aware about a child's education and progress by not making them work.",
         img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366531/rotoract/events/IMG_20230621_154853_gzqjhl.png"
     },
     {
-        id:22,
+        id:21,
         date:"18th June, 2023",
         name:"Snehan",
         desc:"This Father's Day, The Rotaract Club came up with SNEHAN, an extraordinary event for this spectacular occasion. Every click brings forth something meaningful supporting a mysterious cause that can uplift lives discreetly.",
