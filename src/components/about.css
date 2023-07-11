@@ -50,6 +50,9 @@
     color:white;
     font-weight: 700;
 }
+.plus::after{
+    content: "+";
+}
 .se{
     width:100vw;
     justify-content: space-evenly;
