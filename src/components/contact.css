@@ -64,6 +64,7 @@
 .contact-primary, .contact-secondary{
     float: left;
     padding: 4rem 5rem;
+    box-shadow: 0 8px 32px 15px rgba( 31, 38, 135, 0.37 );
 }
 .contact-content h3 {
     margin-top: 0;
@@ -72,6 +73,7 @@
 }
 h6, .h6 {
     font-size: 1rem;
+    font-family: Montserrat;
     line-height: 1.385;
     text-transform: uppercase;
     letter-spacing: .4rem;
@@ -97,14 +99,12 @@ input[type="email"], input[type="number"], input[type="search"], input[type="tex
     border: 0;
     outline: none;
     color: white;
-    font-family: "montserrat-light", sans-serif;
+    font-family: Montserrat;
     font-size: 1rem;
-    line-height: 3rem;
+    line-height: 2rem;
     max-width: 100%;
     background: transparent;
     border-bottom: 2px solid rgba(0, 0, 0, 0.15);
-    -webkit-transition: all 0.3s ease-in-out;
-    transition: all 0.3s ease-in-out;
 }
 .full-width{
     width:100%;
@@ -130,6 +130,9 @@ input[type="email"], input[type="number"], input[type="search"], input[type="tex
 }
 .contact-secondary .cinfo {
     margin-bottom: 4.8rem;
+}
+.cinfo{
+    font-family: Montserrat;
 }
 .cinfo h5{
     color: #0951a6;
