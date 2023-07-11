@@ -1,6 +1,6 @@
 .s-contact {
     background-color: #151515;
-    background-image: url(../contact-bg.jpg);
+    background-image: url(../contact.jpg);
     background-repeat: no-repeat;
     background-position: center, center;
     padding-top: 15rem;
@@ -145,13 +145,6 @@ input[type="email"], input[type="number"], input[type="search"], input[type="tex
 .icon{
     height:35px;
 }
-
-
-
-
-
-
-
 
 @media only screen and (max-width: 600px){
 .s-contact {
