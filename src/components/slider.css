@@ -23,19 +23,21 @@
   bottom: -5vh;
   position: absolute;
   text-align: left;
-  font-family: Ubuntu;
+  font-family: Montserrat;
+  font-weight: 500;
   margin-bottom: -30px;
   padding: 20px;
-  color: black;
-  -webkit-text-fill-color: black; /* Will override color (regardless of order) */
-  -webkit-text-stroke-width: 0.5px;
-  -webkit-text-stroke-color: white;
+  /* color: black;
+  -webkit-text-fill-color: black;
+  -webkit-text-stroke-width: 0.3px;
+  -webkit-text-stroke-color: white; */
   text-shadow: 4px 4px 4px #000000;
 }
 
 .Name {
   position:relative;
-  font-family: Ubuntu;
+  font-family: Montserrat;
+  font-weight: 500;
   text-align: left;
   font-size: 35px;
 }
@@ -59,7 +61,7 @@
   font-size: 25px;
   size:40px;
   margin-bottom: 20px;
-  color: black;
+  color: whitesmoke;
   transition: 0.3s;
 }
 
