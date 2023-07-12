@@ -234,7 +234,7 @@ export const rotoEvents=[
         date:"27th November,2022",
         name:"Vivartan",
         desc:"It is the same show, characters and responsibilities have the same glow, just the faces are getting switched. 'VIVARTAN: Change Over Day' - The Post Installation Ceremony has announced its arrival. The day has arrived when the post holders will retire and start a new journey in life. It is now the time to welcome the next generation of leaders. New faces, new energy but the same motto of serving.",
-        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366547/rotoract/events/IMG_20221127_124107_sx4juq.jpg"
+        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/a_270/v1689145220/20230712_103157_0000_nj6hfh.png"
     },
     {
         id:13,
@@ -283,7 +283,7 @@ export const rotoEvents=[
         date:"1st May,2023",
         name:"Rudrabhishek Puja",
         desc:"Carrying on with our traditions, the Rotaract club of BIT Sindri performed Rudrabhishek Puja in Baba Thaneshwar Bhootnath Mandir, BIT Sindri, on May 1, 2023.Under the guidance of the priest, all rituals were practiced by the members. The ceremony was followed by the chanting of mantras, hawan, and Pushpanjali. After the puja, offerings were distributed among the devotees. Rudrabhishek Puja is performed to alleviate one's sufferings and bring prosperity to one's family.",
-        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366529/rotoract/events/1683295461664_fwvbdw.jpg"
+        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1689145206/SAVE_20230712_102813-02_a5d8ef.jpg"
     },
     {
         id:20,
