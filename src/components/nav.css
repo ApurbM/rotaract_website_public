@@ -23,8 +23,9 @@ display:flex;
     background-color:transparent;
 }
 .active{
-    background-color: #023649;
-    animation: ease-in;
+    /* background: url("/src/dragon-scales.png"); */
+    background: rgb(137,0,164);
+    background: linear-gradient(180deg, rgba(137,0,164,1) 0%, rgba(21,51,85,1) 100%);
 }
 @media screen and (max-width:800px) {
     .link{
