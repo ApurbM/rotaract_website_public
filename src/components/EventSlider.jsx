@@ -4,7 +4,7 @@ import { useState } from "react";
 import styled from "styled-components";
 import { rotoEvents } from "../data";
 import { mobile } from "../responsive";
-import background from "../protruding-squares.png"
+import background from "../dragon-scales.png"
 
 const Container = styled.div`
   width: 100%;
@@ -84,11 +84,11 @@ const Cards = styled.div`
     align-items: center;
     box-shadow: 0 10px 20px black;
     height:550px;
-    background-color: rgba(28, 104, 139, 0.7);
+    background-color: rgba(28, 104, 139, 0.3);
     ${mobile({ flexDirection: "column",height:"auto" })}
 `
 const EventWrapper = styled.div`
-  background-size: 100px 50px;
+  // background-size: 100px 50px;
   background-image: url(${background});
 `
 const Head = styled.h1`
