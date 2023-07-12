@@ -1,5 +1,4 @@
 import styled from "styled-components";
-import background from "../hero-bg.JPG";
 // import { Button } from "react-bootstrap";
 import "./Hero.css";
 import { useEffect } from "react";
@@ -143,7 +142,7 @@ const Hero = () => {
     });
   }, []);
   return (
-    <Bck style={{ backgroundImage: `url(${background})`, overflow: "hidden" }}>
+    <Bck style={{ backgroundImage: `url(https://res.cloudinary.com/dhxpfw6in/image/upload/v1689150964/rotoract/hero-bg_v7kwdo.jpg)`, overflow: "hidden" }}>
       <Overlay></Overlay>
       <ShadowOverlay></ShadowOverlay>
       <HomeContent>
