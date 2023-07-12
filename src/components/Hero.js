@@ -33,7 +33,7 @@ const Overlay = styled.div`
   left: 0;
   width: 100%;
   height: 100%;
-  opacity: 0.65;
+  opacity: 0.35;
   background-color: #000000;
 `;
 const ShadowOverlay = styled.div`
@@ -83,10 +83,10 @@ const Row = styled.div`
   })}
 `;
 const H3 = styled.h3`
-  font-family: "montserrat-medium", sans-serif;
+  font-family: Montserrat;
   font-size: 0.8rem;
   font-weight: 700;
-  color: rgba(255, 255, 255, 0.5);
+  color: rgba(255, 255, 255);
   text-transform: uppercase;
   letter-spacing: 0.3rem;
   position: relative;
@@ -127,6 +127,7 @@ const H1 = styled.h1`
   color: white;
   font-size: 3.5rem;
   font-weight: bold;
+  letter-spacing: 0.25rem;
   ${tablet({
     fontSize: "2.7rem",
   })}
@@ -152,7 +153,7 @@ const Hero = () => {
             style={{ fontFamily: "montserrat-medium, sans-serif" }}
             data-aos="fade-up"
           >
-            Fellowship Through Service
+            Service Above Self
           </H1>
           {/* <HomeContentButton data-aos="fade-up">
             <Button
