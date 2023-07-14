@@ -43,7 +43,7 @@ const Slide = styled.div`
   display: flex;
   justify-content: space-evenly;
   align-items: center;
-  ${mobile({ height:"auto",marginBottom:"150px" })}
+  ${mobile({ height:"auto",marginBottom:"20px" })}
 `;
 const ImageContainer = styled.div`
   height: 100%;
@@ -64,19 +64,20 @@ const InfoContainer = styled.div`
 `;
 const Title = styled.h1`
   font-size: 40px;
+  margin-left: -20px;
   font-family: Montserrat;
   color: white;
   font-weight: bold;
-  ${mobile({ fontSize:"25px",position:"relative" })}
+  ${mobile({ fontSize:"25px",position:"relative",marginTop:"-30px",marginLeft:"-30px"})}
 `;
 const Desc = styled.p`
-  margin: 30px 0px;
+  margin: 30px -20px;
   font-size: 15px;
   font-weight: 500;
   font-family: Montserrat;
-  letter-spacing: 2px;
+  letter-spacing: 1.5px;
   color: white;
-  ${mobile({ fontSize:"10px",position:"relative",maxHeight:"300px",overflowY:"scroll" })}
+  ${mobile({ fontSize:"10px",position:"relative",maxHeight:"300px",overflowY:"scroll",marginLeft:"-30px",marginRight:"-30px",marginBottom:"-10px"})}
 `;
 const Cards = styled.div`
     width:70%;
