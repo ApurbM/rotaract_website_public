@@ -30,7 +30,7 @@ const ContactUs = () => {
   });
   const onSubmit = (e) => {
     e.preventDefault();
-    send("service_k6r053b", "template_ews6eyj", toSend, "Kt2aPFGYy6fJBu5RR")
+    send("service_3ikbbzq", "template_dkhzctp", toSend, "bzSA0fg3U60bca9js")
       .then((response) => {
         console.log("SUCCESS!", response.status, response.text);
       })
