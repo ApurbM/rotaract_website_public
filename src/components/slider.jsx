@@ -77,10 +77,10 @@ const Slides = () => {
     const [slideIndex,setSlideIndex] = useState(0)
     const handleClick = (direction)=>{
         if(direction==="left"){
-            setSlideIndex(slideIndex>0? slideIndex-1:14)
+            setSlideIndex(slideIndex>0? slideIndex-1:15)
         }
         else{
-            setSlideIndex(slideIndex<14? slideIndex+1 :0)
+            setSlideIndex(slideIndex<15? slideIndex+1 :0)
         }
     }
   return (
