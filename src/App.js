@@ -10,6 +10,8 @@ import 'bootstrap/dist/css/bootstrap.css';
 import ContactUs from './components/Contactus';
 import Footer from './components/Footer';
 import EventSlider from './components/EventSlider';
+import React,{useState} from 'react';
+
 
 const Main = styled.div`
     font-family: "lora-regular", serif;
@@ -22,10 +24,20 @@ const Main = styled.div`
     padding: 0;
 `
 
-
 function App() {
+
+  const [loading,setLoading]=useState(true)
+  const preloader = document.querySelector('.preloader')
+
+  if(preloader){
+    console.log('hit')
+    setTimeout(()=>{
+      preloader.style.display="none";
+      setLoading(false)
+    },3000)
+  }
   return (
-<Main style={{overflow:"hidden"}}>
+!loading && (<Main style={{overflow:"hidden"}}>
     <Navbar></Navbar>
     <Hero></Hero>
     <About></About>
@@ -35,7 +47,7 @@ function App() {
     <ContactUs></ContactUs>
     <Footer/>
 </Main>
-    
+    )
 
   );
 }
