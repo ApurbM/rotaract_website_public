@@ -157,7 +157,7 @@ export const rotoEvents=[
         date:"26th February,2023",
         name:"LN-4 Limb Camp",
         desc:"The members of the Rotaract club of BIT Sindri volunteered at a welfare mechanical limb camp organised by Rotary Dhanbad on February 26 at Jeevan Jyoti School in Dhanbad. The limb fitting was done in different steps: photo in, fitting, training, counselling, and photo out. Our task was to guide them and see that all the procedures were done correctly. The beneficiaries were happy to be able to use their hands and do all the things they wanted to. We were happy to see their smiles and excitement, and the blessings we received made us feel so proud.",
-        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366547/rotoract/events/IMG20230226093217_xsxsgd.jpg"
+        img:"https://res.cloudinary.com/dhxpfw6in/image/upload/v1687366533/rotoract/events/IMG-20230226-WA0064_ykz1gk.jpg"
     },
     {
         id:7,
