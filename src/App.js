@@ -34,7 +34,7 @@ function App() {
     setTimeout(()=>{
       preloader.style.display="none";
       setLoading(false)
-    },3000)
+    },6000)
   }
   return (
 !loading && (<Main style={{overflow:"hidden"}}>
