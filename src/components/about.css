@@ -76,6 +76,7 @@
     }
     .s-about{
         padding-top: 4rem;
+        /* height: 200vh; */
     }
     .content{
         padding:20px;
@@ -92,6 +93,6 @@
     .content__about{
         padding:40px 30px;
         text-align: center;
-        /* font-size: 7vw; */
+        /* font-size: 5vw; */
     }
 }
