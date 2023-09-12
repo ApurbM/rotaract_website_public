@@ -143,7 +143,7 @@ const Hero = () => {
     });
   }, []);
   return (
-    <Bck style={{ backgroundImage: `url(https://res.cloudinary.com/dhxpfw6in/image/upload/v1689150964/rotoract/hero-bg_v7kwdo.jpg)`, overflow: "hidden" }}>
+    <Bck style={{ backgroundImage: `url(https://res.cloudinary.com/djqfem5lk/image/upload/v1694522919/Rotaract%20Events/hero_bg_compressed_pomwyi.jpg)`, overflow: "hidden" }}>
       <Overlay></Overlay>
       <ShadowOverlay></ShadowOverlay>
       <HomeContent>

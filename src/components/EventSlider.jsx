@@ -107,9 +107,9 @@ const EventSlider = () => {
   const [slideIndex, setSlideIndex] = useState(0);
   const handleClick = (direction) => {
     if (direction === "left") {
-      setSlideIndex(slideIndex > 0 ? slideIndex - 1 : 22);
+      setSlideIndex(slideIndex > 0 ? slideIndex - 1 : 24);
     } else {
-      setSlideIndex(slideIndex < 22 ? slideIndex + 1 : 0);
+      setSlideIndex(slideIndex < 24 ? slideIndex + 1 : 0);
     }
   };
   return (
