@@ -104,9 +104,9 @@ function OffCanvasExample({ name, ...props }) {
               <BrowserRouter>
                     <Link style={{textDecoration:'none',color:'yellow',paddingTop:'10px'}} to= {{pathname:"/", hash:"#"}} smooth reloadDocument={true} onClick={handleClose} >Home</Link>
                     <Link style={{textDecoration:'none',color:'yellow',paddingTop:'10px'}} to={{pathname:"/", hash:"#about"}} smooth reloadDocument={true} onClick={handleClose} >About</Link>
-                    <Link style={{textDecoration:'none',color:'yellow',paddingTop:'10px'}} to= {{pathname:"/", hash:"#secJoin"}} smooth reloadDocument={true} onClick={handleClose} >Join Us</Link>
                     <Link style={{textDecoration:'none',color:'yellow',paddingTop:'10px'}} to= {{pathname:"/", hash:"#slides"}} smooth reloadDocument={true} onClick={handleClose} >Events</Link>
-                    <Link style={{textDecoration:'none',color:'yellow',paddingTop:'10px'}} to= {{pathname:"/", hash:"#contactUs"}} smooth reloadDocument={true} onClick={handleClose} >Contact Us</Link>                    
+                    <Link style={{textDecoration:'none',color:'yellow',paddingTop:'10px'}} to= {{pathname:"/", hash:"#contactUs"}} smooth reloadDocument={true} onClick={handleClose} >Contact Us</Link>  
+                    <Link style={{textDecoration:'none',color:'yellow',paddingTop:'10px'}} to= "https://forms.gle/KtEkQwN367BfinTB6" target="blank">Join Us</Link>                  
               </BrowserRouter>
           </Offcanvas.Body>
         </Offcanvas>
@@ -132,11 +132,11 @@ const Navbar =()=>{
         <Nav className={navbar? 'active' : 'inactive' }>
             <Logo><img src={logo} width="250px"></img></Logo>
                     <BrowserRouter className="flex sb br">
-                    <Link style={{textDecoration:'none',color:'#fabfab',padding:'0px 20px'}} className='link' to= {{pathname:"/", hash:"#contactUs"}} smooth reloadDocument={true}>Contact Us</Link>
-                    <Link style={{textDecoration:'none',color:'#fabfab',padding:'0px 20px'}} className='link' to= {{pathname:"/", hash:"#slides"}} smooth reloadDocument={true}>Events</Link>
-                    <Link style={{textDecoration:'none',color:'#fabfab',padding:'0px 20px'}} className='link' to= {{pathname:"/", hash:"#secJoin"}} smooth reloadDocument={true}>Join Us</Link>
-                    <Link style={{textDecoration:'none',color:'#fabfab',padding:'0px 20px'}} className='link' to={{pathname:"/", hash:"#about"}} smooth reloadDocument={true}>About</Link>
-                    <Link style={{textDecoration:'none',color:'#fabfab',padding:'0px 20px'}} className='link' to= {{pathname:"/", hash:"#"}} smooth reloadDocument={true}>Home</Link>
+                    <Link style={{textDecoration:'none',padding:'0px 20px'}} className='link' to= {{pathname:"/", hash:"#contactUs"}} smooth reloadDocument={true}>Contact Us</Link>
+                    <Link style={{textDecoration:'none',padding:'0px 20px'}} className='link' to= {{pathname:"/", hash:"#slides"}} smooth reloadDocument={true}>Events</Link>
+                    <Link style={{textDecoration:'none',padding:'0px 20px'}} className='link' to={{pathname:"/", hash:"#about"}} smooth reloadDocument={true}>About</Link>
+                    <Link style={{textDecoration:'none',padding:'0px 20px'}} className='link' to= {{pathname:"/", hash:"#"}} smooth reloadDocument={true}>Home</Link>
+                    <Link style={{textDecoration:'none',padding:'0px 20px'}} className='link blink' to= "https://forms.gle/KtEkQwN367BfinTB6" target="blank">Join Us</Link>
                     </BrowserRouter>
             <OffCanvasExample placement='end' name='end' />
             </Nav>
