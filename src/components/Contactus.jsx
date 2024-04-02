@@ -1,18 +1,18 @@
-import AOS from "aos";
-import "aos/dist/aos.css";
-import "./contact.css";
-import { useState, useEffect } from "react";
-import "./about.css";
-import fontawesome from "@fortawesome/fontawesome";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import AOS from 'aos';
+import 'aos/dist/aos.css';
+import './contact.css';
+import { useState, useEffect } from 'react';
+import './about.css';
+import fontawesome from '@fortawesome/fontawesome';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import {
   faFacebookF,
   faYoutube,
   faInstagram,
-} from "@fortawesome/free-brands-svg-icons";
-import { send } from "emailjs-com";
-import { BrowserRouter } from "react-router-dom";
-import { Link } from "react-router-dom";
+} from '@fortawesome/free-brands-svg-icons';
+import { send } from 'emailjs-com';
+import { BrowserRouter } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 
 fontawesome.library.add(faFacebookF, faYoutube, faInstagram);
 
@@ -23,19 +23,19 @@ const ContactUs = () => {
     });
   }, []);
   const [toSend, setToSend] = useState({
-    from_name: "",
-    from_mail: "",
-    subject: "",
-    message: "",
+    from_name: '',
+    from_mail: '',
+    subject: '',
+    message: '',
   });
   const onSubmit = (e) => {
     e.preventDefault();
-    send("service_3ikbbzq", "template_dkhzctp", toSend, "bzSA0fg3U60bca9js")
+    send('service_3ikbbzq', 'template_dkhzctp', toSend, 'bzSA0fg3U60bca9js')
       .then((response) => {
-        console.log("SUCCESS!", response.status, response.text);
+        console.log('SUCCESS!', response.status, response.text);
       })
       .catch((err) => {
-        console.log("FAILED...", err);
+        console.log('FAILED...', err);
       });
   };
   const handleChange = (e) => {
@@ -136,10 +136,10 @@ const ContactUs = () => {
                   <h5>Where to Find Us</h5>
                   <p>
                     Rotaract Club Room,
-                    <br/>
+                    <br />
                     Beside BIT Canteen,
-                    <br/>
-                    BIT SINDRI Campus, <br/>
+                    <br />
+                    BIT SINDRI Campus, <br />
                     Dhanbad - 828123
                   </p>
                 </div>
@@ -155,7 +155,9 @@ const ContactUs = () => {
                 <div className="cinfo">
                   <h5>Call Us At</h5>
                   <p>
-                    Phone: (+91) 9523318299<br/>(+91) 6201452935
+                    (+91) 7488961621
+                    <br />
+                    (+91) 9835618238
                     <br />
                   </p>
                 </div>
@@ -164,7 +166,7 @@ const ContactUs = () => {
                     <BrowserRouter>
                       <Link
                         to="https://www.facebook.com/profile.php?id=100093690961481"
-                        style={{ color: "white" }}
+                        style={{ color: 'white' }}
                         target="_blank"
                       >
                         <FontAwesomeIcon
@@ -178,7 +180,7 @@ const ContactUs = () => {
                     <BrowserRouter>
                       <Link
                         to="https://www.instagram.com/rotaractbitsindri/"
-                        style={{ color: "white" }}
+                        style={{ color: 'white' }}
                         target="_blank"
                       >
                         <FontAwesomeIcon
@@ -192,7 +194,7 @@ const ContactUs = () => {
                     <BrowserRouter>
                       <Link
                         to="https://www.linkedin.com/company/rotaract-club-of-bit-sindri/about/"
-                        style={{ color: "white" }}
+                        style={{ color: 'white' }}
                         target="_blank"
                       >
                         <FontAwesomeIcon
